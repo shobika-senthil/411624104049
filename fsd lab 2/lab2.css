@@ -1,0 +1,10 @@
+button {
+    background-color: red;
+    color: yellow;
+    padding: 10px;
+    border: none;
+}
+
+#result {
+    margin-top: 20px;
+}
